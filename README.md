@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/northwestern-undergraduate-resume-template?ref=github)
 
-![Northwestern Undergraduate Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a261cb-3276-71ad-8ef0-8f1d60eb0f30/1797061279025.webp)
+![Northwestern Undergraduate Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a261cb-3276-71ad-8ef0-8f1d60eb0f30/1797154223259.webp)
 
 [Download the sample PDF](northwestern-undergraduate-resume-template.pdf)
 
