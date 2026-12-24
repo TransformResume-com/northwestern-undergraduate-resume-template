@@ -10,6 +10,14 @@
 
 A one-page resume for undergraduate students applying for internships, campus jobs and first roles. Centered name, campus and permanent address, then education, leadership, work, activities and skills in a compact Arial layout.
 
+## Who this is for
+
+Students and graduates of Northwestern Undergraduate (NORTHWESTERN) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+Northwestern Undergraduate resume template, Northwestern Undergraduate resume, Northwestern Undergraduate CV, NORTHWESTERN resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
